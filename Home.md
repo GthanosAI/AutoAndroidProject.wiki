@@ -4,16 +4,12 @@
 projectDir=/output/ #路径
 package=com.ifog.demo #包名
 project=Demo #项目名称
-# if you wan to user mac, set system = mac and install 'gsed' like below:
-#   brew install gsed
-system=mac
-
 [api]  #retrofit 接口
 domain=[dom1,dom2,dom3]
 method=p #p:post, g:get, d:delete, p:put, 请求方法
 param=r[body]|s[id]|i[ps]|l[machineId], #r:request body, s:string, i:int, l:long 请求参数
 
-#[page1]
+### #[page1]
 #subPackage=home[c] c:normal, p:pull refresh, m:pull up and down,
 #model=HomeData
 #type=[a] a:adapter, mvp:mvp
